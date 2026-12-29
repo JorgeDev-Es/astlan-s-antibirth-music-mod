@@ -1,18 +1,25 @@
 <music root="music/">
   <track id="1" name="Basement" intro="Diptera Sonata Intro.ogg" path="Diptera Sonata(Basement).ogg" layerintro="Diptera Layer Intro.ogg" layer="Diptera Layer.ogg" loop="true" />
+  <track id="2" name="Caves" intro="The Caves Intro.ogg" path="The Caves.ogg" layerintro="The Caves Layer Intro.ogg" layer="The Caves Layer.ogg" loop="true" mul="0.95" layermul="0.95" />
   <track id="3" name="Depths" intro="The Depths Intro.ogg" path="The Depths.ogg" layerintro="The Depths Layer Intro.ogg" layer="The Depths Layer.ogg" loop="true" />
   <track id="4" name="Cellar" intro="The Cellar Alt Intro.ogg" path="The Cellar Alt.ogg" layerintro="The Cellar Layer Intro.ogg" layer="The Cellar Layer.ogg" loop="true" />
+  <track id="5" name="Catacombs" intro="Catacombs Intro.ogg" path="Catacombs.ogg" layerintro="Catacombs Layer Intro.ogg" layer="Catacombs Layer.ogg" loop="true" mul="0.91" layermul="0.91" />
   <track id="6" name="Necropolis" intro="Necropolis Intro.ogg" path="Necropolis.ogg" layerintro="Necropolis Layer Intro.ogg" layer="Necropolis Layer.ogg" loop="true" />
   <track id="7" name="Womb" intro="The Womb Chapter Four Intro.ogg" path="The Womb Chapter Four.ogg" layerintro="The Womb Layer Intro.ogg" layer="The Womb Layer.ogg" loop="true" />
+  <track id="8" name="Game Over" path="You Died.ogg" loop="true" />
   <track id="9" name="Boss" intro="Fight Ogg/Basic Boss Fight Intro.ogg" path="Fight Ogg/Basic Boss Fight.ogg" loop="true" />
   <track id="10" name="Cathedral" intro="Cathedral Intro.ogg" path="Cathedral Chant.ogg" layerintro="Cathedral Layer Intro.ogg" layer="Cathedral Layer.ogg" loop="true" />
+	<track id="11" name="Sheol" intro="Sheol Intro.ogg" path="Sheol.ogg" layerintro="Sheol Layer Intro.ogg" layer="Sheol Layer.ogg" loop="true" mul="0.88" layermul="0.88" />
   <track id="12" name="Dark Room" intro="Dark Room Alt Chapter 6 intro.ogg" path="Dark Room Alt Chapter 6.ogg" loop="true" />
+	<track id="13" name="Chest" intro="Chest Room Intro.ogg" path="Chest Room Chapter 6.ogg" layerintro="Chest Layer Intro.ogg" layer="Chest Layer.ogg" loop="true" mul="0.66" layermul="0.66" />
+	<track id="14" name="Burning Basement" intro="Afterbirth/burning basement Intro.ogg" path="Afterbirth/burning basement Loop.ogg" layerintro="Afterbirth/burning basement Intro silent.ogg" layer="Afterbirth/Burning Basement GUitar Layer_04.ogg" loop="true" mul="0.94" layermul="0.92" />
   <track id="15" name="Flooded Caves" intro="Afterbirth/Kave Diluvii (Flooded Caves)Intro.ogg" path="Afterbirth/Kave Diluvii (Flooded Caves) loop.ogg" layerintro="Afterbirth/Kave Diluvii (Flooded Caves)Intro silent.ogg" layer="Afterbirth/Kave Diluvii (Flooded Caves) Layer.ogg" loop="true" />
   <track id="16" name="Dank Depths" intro="Afterbirth/Pulso Profundum (dank Depths ) intro.ogg" path="Afterbirth/Pulso Profundum (dank Depths ) Loop.ogg" layerintro="Afterbirth/Pulso Profundum (dank Depths ) intro silent.ogg" layer="Afterbirth/Pulso Profundum (dank Depths ) Layer.ogg" loop="true" />
   <track id="17" name="Scarred Womb" intro="Afterbirth/Cicatrix (Scarred Womb) Intro.ogg" path="Afterbirth/Cicatrix (Scarred Womb) Loop.ogg" layerintro="Afterbirth/Cicatrix (Scarred Womb) Intro silent.ogg" layer="Afterbirth/Cicatrix (Scarred Womb) Layer.ogg" loop="true" />
   <track id="18" name="Blue Womb" intro="Afterbirth/Nativitate  (Dead Womb Floor) Intro.ogg" path="Afterbirth/Nativitate (Dead Womb Floor) Loop.ogg" layerintro="Afterbirth/Nativitate  (Dead Womb Floor) Intro silence.ogg" layer="Afterbirth/Nativitate (Dead Womb Floor) Layer.ogg" loop="true" />
   <!-- <track id="19" name="Utero" intro="utero intro.ogg" path="Utero.ogg" layerintro="utero intro heavy.ogg" layer="Utero Heavy.ogg" loop="true" layermode="2" layerfadespeed="0.005" /> -->
   <track id="19" name="Utero" intro="utero intro.ogg" path="Utero.ogg" layerintro="utero intro heavy.ogg" layer="Utero Heavy.ogg" loop="true" />
+  <track id="20" name="Boss (Depths - Mom)" path="Fight Ogg/Mom Fight.ogg" loop="true" mul="0.75" />
   <!-- <track id="21" name="Boss (Womb - Mom's Heart)" path="Fight Ogg/Womb Fight.ogg" loop="true" /> Story boss, has True version -->
   <!-- <track id="22" name="Boss (Cathedral - Isaac)" path="Fight Ogg/Isaac Fight.ogg" loop="true" /> Story boss, has True version -->
   <track id="23" name="Boss (Sheol - Satan)" intro="fight ogg/satan fight intro.ogg" path="Fight Ogg/Satan Fight.ogg" loop="true" />
@@ -22,12 +29,19 @@
   <track id="27" name="Boss (Blue Womb - Hush)" intro="Afterbirth/Morituros (dead womb boss) intro.ogg" path="Afterbirth/Morituros (dead womb boss) Loop.ogg" loop="true" />
   <!-- <track id="28" name="Boss (Ultra Greed)" intro="Afterbirth/Chorus Mortis (Punk Credit) Intro.ogg" path="Afterbirth/Chorus Mortis (Punk Credit) Loop.ogg" loop="true" /> Story boss, has True version -->
   <track id="30" name="Library Room" intro="Library Intro.ogg" path="Library.ogg" loop="true" />
+  <track id="31" name="Secret Room" intro="Secret to Everyone Intro.ogg" path="Secret to Everyone.ogg" loop="true" />
   <track id="32" name="Secret Room Alt" path="Secret Room ALT.ogg" loop="true" />
+  <track id="33" name="Devil Room" path="Deal With the Devil.ogg" loop="true" />
+  <track id="34" name="Angel Room" intro="Angel Room intro.ogg" path="Angel Room.ogg" loop="true" />
   <track id="35" name="Shop Room" intro="Store Loop Intro.ogg" path="Store Loop.ogg" loop="true" />
+  <track id="36" name="Arcade Room" intro="Retro Beats Intro 8-6-14.ogg" path="Retro Beats 8-6-14.ogg" loop="true" mul=".95" />
   <track id="37" name="Boss Room (empty)" intro="The Calm intro.ogg" path="The Calm.ogg" loop="true" />
+  <track id="38" name="Challenge Room (fight)" path="Ambush.ogg" loop="true" mul="0.88" />
+  <track id="39" name="Boss Rush" path="Boss Rush.ogg" loop="true" mul="0.75" />
   <track id="40" name="Boss Rush (jingle)" path="JINGLE OGG/Ambush Jinle outro V3_04.ogg" loop="false" />
 
   <!-- REPENTANCE BEGIN -->
+  <track id="41" name="Boss (alternate alternate)" path="Repentance/Boss ALT.ogg" loop="true" mul="0.6" />
   <track id="42" name="Boss Death Alternate Alternate (jingle)" path="Repentance/Alt Boss Track Jingle.ogg" loop="false" mul="2.2" />
 
   <!-- <track id="43" name="Boss (Mother)" path="Repentance/MOTHER_BOSS_V6.ogg" loop="true" mul="1.25" /> Story boss, has True version -->
@@ -50,6 +64,7 @@
   <track id="52" name="Boss Room (empty, twisted)" intro="Repentance/The Calm Twisted V4 Intro.ogg" path="Repentance/The Calm Twisted V4 Loop.ogg" loop="true" mul="1.2" />
   <!-- REPENTANCE END -->
 
+  <track id="60" name="Credits" path="Credits Roll.ogg" loop="true" mul="0.9" />
   <track id="61" name="Title Screen" intro="Title Screen Intro.ogg" path="Title Screen.ogg" loop="true" />
   <track id="62" name="Title Screen (Afterbirth)" intro="Afterbirth/ReGenesis V3 intro.ogg" path="Afterbirth/ReGenesis (loop) V3.ogg" loop="true" />
 
@@ -86,12 +101,16 @@
   <track id="98" name="Boss Hush Death (jingle)" path="Afterbirth/Morituros (dead womb boss) outro.ogg" loop="false" />
   <track id="100" name="Intro Voiceover" path="IntroVoiceover.ogg" loop="false" />
   <track id="101" name="Epilogue Voiceover" path="Epilogue_01m.ogg" loop="false" />
+  <track id="102" name="Void" path="Void.ogg" loop="true" mul="0.95" />
+  <track id="103" name="Boss (Void)" path="Fight Ogg/Delirium Fight.ogg" loop="true" mul="0.97" />
   <!-- REPENTANCE BEGIN -->
   <track id="104" name="Downpour" intro="repentance/downpour intro.ogg" path="Repentance/Downpour.ogg" loop="true" />
   <track id="105" name="Mines" intro="repentance/mines intro.ogg" path="Repentance/Mines.ogg" loop="true" />
   <track id="106" name="Mausoleum" intro="repentance/mausoleum intro.ogg" path="Repentance/Mausoleum.ogg" loop="true" />
   <track id="107" name="Corpse" intro="Repentance/corpse intro.ogg" path="Repentance/Corpse.ogg" loop="true" />
   <track id="108" name="Dross" intro="Repentance/sewer intro.ogg" path="Repentance/Sewer.ogg" loop="true" />
+  <track id="109" name="Ashpit" intro="Repentance/Ash Pit Intro.ogg" path="Repentance/Ash Pit.ogg" layerintro="Repentance/Ash Pit Heavy Intro.ogg" layer="Repentance/Ash Pit Heavy.ogg" loop="true" layermode="2" mul="0.83" layermul="0.73" layerfadespeed="0.005" />
+  <track id="110" name="Gehenna" path="Repentance/Gehenna.ogg" layer="Repentance/Gehenna Heavy.ogg" loop="true" layermode="2" layerfadespeed="0.005" mul="0.86" layermul="0.75" />
   <track id="111" name="not done" intro="The Womb Chapter Four Intro.ogg" path="The Womb Chapter Four.ogg" layerintro="The Womb Layer Intro.ogg" layer="The Womb Layer.ogg" loop="true" layerfadespeed="0.005" />
   <track id="112" name="Home" path="Repentance/Echoes Of Mom.ogg" layer="Repentance/Echoes of Mom Twisted V2.ogg" loop="true" layerfadespeed="0.005" layermode="2" />
   <track id="113" name="Final Voiceover" path="Repentance/End End End VO.ogg" loop="false" />
@@ -108,4 +127,12 @@
     <layer path="Repentance/backwards/Genesis ii Reverse Mausoleum Layer (Bass).ogg" mul="1.2" />
   </track>
   <!-- REPENTANCE END -->
+
+  <!-- REPENTANCE+ BEGIN -->
+  <track id="119" name="Deathmatch" path="Repentance/Deathmatch.ogg" loop="true" />
+  <track id="120" name="Title Screen (Christmas)" path="Repentance/events/xmas/Title Screen Xmas 2026 loop.ogg" loop="true" />
+  <track id="121" name="Basement (Christmas)" path="Repentance/events/xmas/Diptera Sonata Christmas 2026 loop.ogg" loop="true" />
+  <track id="122" name="Boss (Christmas)" path="Repentance/events/xmas/Crusade Christmas 2026.ogg" loop="true" />
+  <track id="123" name="Boss (Cathedral - Christmas)" path="Repentance/events/xmas/Infanticide Christmas 2026 loop.ogg" loop="true" />
+  <!-- REPENTANCE+ END -->
 </music>
