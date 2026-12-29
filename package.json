@@ -27,7 +27,7 @@
     "isaacscript": "6.0.14",
     "isaacscript-lint": "8.1.0",
     "tsx": "4.23.16",
-    "typescript": "7.1.2",
+    "typescript": "6.0.2",
     "typescript-to-lua": "1.37.6"
   }
 }
