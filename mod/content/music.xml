@@ -1,0 +1,41 @@
+<music root="music/">
+	<!--"True" means with intro (in some cases there is no intro, but for consistency we still create "True" copy)-->
+	<track name="True Mom's Heart" intro="Modded/Mom's Heart - Gloria Filio [Intro].ogg" path="Modded/Mom's Heart - Gloria Filio [Loop].ogg" loop="true" />
+	<track name="Mom's Heart" path="Modded/Mom's Heart - Gloria Filio [Loop].ogg" loop="true" />
+	<track name="True Isaac" intro="Modded/Isaac - Misericorde [Intro].ogg" path="Modded/Isaac - Misericorde [Loop].ogg" loop="true" />
+	<track name="Isaac" path="Modded/Isaac - Misericorde [Loop].ogg" loop="true" />
+	<track name="True Mother" intro="Modded/Mother - Memento Mori [Intro].ogg" path="Modded/Mother - Memento Mori [Loop].ogg" loop="true" />
+	<track name="Mother" path="Modded/Mother - Memento Mori [Loop].ogg" loop="true" />
+	<track name="True Blue Baby" intro="Modded/Blue Baby - Rapturepunk [Intro].ogg" path="Modded/Blue Baby - Rapturepunk [Loop].ogg" loop="true" />
+	<track name="Blue Baby" path="Modded/Blue Baby - Rapturepunk [Loop].ogg" loop="true" />
+	<track name="True Lamb" intro="Modded/Lamb - Fitnah [Intro].ogg" path="Modded/Lamb - Fitnah [Loop].ogg" loop="true" />
+	<track name="Lamb" path="Modded/Lamb - Fitnah [Loop].ogg" loop="true" />
+	<track name="True Delirium" intro="Modded/Delirium - Terminal Lucidity [Intro].ogg" path="Modded/Delirium - Terminal Lucidity [Loop].ogg" loop="true" />
+	<track name="Delirium" path="Modded/Delirium - Terminal Lucidity [Loop].ogg" loop="true" />
+	<track name="True Ultra Greed" intro="Modded/Ultra Greed - Non Funkible Token [Intro].ogg" path="Modded/Ultra Greed - Non Funkible Token [Loop].ogg" loop="true" />
+	<track name="Ultra Greed" path="Modded/Ultra Greed - Non Funkible Token [Loop].ogg" loop="true" />
+
+	<track name="Satan" intro="Fight Ogg/Satan Fight Intro.ogg" path="Fight Ogg/Satan Fight.ogg" loop="true" />
+
+	<track name="Arcade Alt" intro="Modded/Arcade - $4cR1f1c14_  [Intro].ogg" path="Modded/Arcade - $4cR1f1c14_  [Loop].ogg" loop="true" />
+	<track name="Shop Alt" path="Modded/Shop - Greed [Loop].ogg" loop="true" />
+
+	<track name="blank" path="blank.ogg" loop="false" />
+
+	<!-- Manual rewrites of music tracks for MMC compatibility -->
+	<track name="Boss MMC" intro="Fight Ogg/Basic Boss Fight Intro.ogg" path="Fight Ogg/Basic Boss Fight.ogg" loop="true" />
+	<track name="Utero MMC" intro="utero intro.ogg" path="Utero.ogg" layerintro="utero intro heavy.ogg" layer="Utero Heavy.ogg" loop="true"/>
+	<track name="Boss (Sheol - Satan) MMC" intro="fight ogg/satan fight intro.ogg" path="Fight Ogg/Satan Fight.ogg" loop="true" />
+	<track name="Boss Mother Death (jingle) MMC" path="Repentance/mother_boss_v6_outro.ogg" loop="false" mul="2.2" />
+	<track name="Planetarium MMC" intro="Repentance/planetarium intro.ogg" path="Repentance/Planetarium.ogg" loop="true" />
+	<track name="Downpour MMC" intro="repentance/downpour intro.ogg" path="Repentance/Downpour.ogg" loop="true" />
+	<track name="Mines MMC" intro="repentance/mines intro.ogg" path="Repentance/Mines.ogg" loop="true" />
+	<track name="Mausoleum MMC" intro="repentance/mausoleum intro.ogg" path="Repentance/Mausoleum.ogg" loop="true" />
+	<track name="Corpse MMC" intro="Repentance/corpse intro.ogg" path="Repentance/Corpse.ogg" loop="true" />
+	<track name="Dross MMC" intro="Repentance/sewer intro.ogg" path="Repentance/Sewer.ogg" loop="true" />
+
+	<!-- Copies of vanilla tracks for Ridiculon alt alt floor tracks -->
+	<track name="Night Soil" path="Ridiculon/Sewer.ogg" layer="Ridiculon/Sewer Heavy.ogg" loop="true" layermode="2" layerfadespeed="0.005" />
+	<track name="Night Soil (reversed)" path="Ridiculon/Dross Reverse.ogg" loop="true" mul="1.2" />
+
+</music>

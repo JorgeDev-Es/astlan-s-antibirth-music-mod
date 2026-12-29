@@ -1,0 +1,20 @@
+<sounds root="sfx/">
+    <sound name="Treasure Jingle (antibirth)">
+        <sample weight="1" path="treasure room discoverA.wav" />
+        <sample weight="1" path="treasure room discoverB.wav" />
+        <sample weight="1" path="treasure room discoverC.wav" />
+        <sample weight="1" path="treasure room discover_03.wav" />
+    </sound>
+
+    <sound name="Treasure Jingle (antibirth, unused)">
+        <sample weight="1" path="modded/treasure room discover unused A.wav" />
+        <sample weight="1" path="modded/treasure room discover unused B.wav" />
+        <sample weight="1" path="modded/treasure room discover unused C.wav" />
+        <sample weight="1" path="modded/treasure room discover unused D.wav" />
+        <sample weight="1" path="modded/treasure room discover unused E.wav" />
+    </sound>
+
+    <sound name="Secret Room Jingle (antibirth)">
+        <sample weight="1" path="secret room find v2_07.wav" />
+    </sound>
+</sounds>
