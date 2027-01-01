@@ -1,6 +1,6 @@
 {
   "name": "astlan-s-antibirth-music",
-  "version": "0.0.3",
+  "version": "1.0.0",
   "description": "A mod for The Binding of Isaac: Repentance.",
   "keywords": [
     "isaac",
@@ -12,6 +12,7 @@
   "license": "GPL-3.0",
   "type": "module",
   "scripts": {
+    "lint": "console.log('todo mal')",
     "build": "tstl",
     "nuke": "isaacscript nuke",
     "publish": "isaacscript publish",
@@ -27,7 +28,7 @@
     "isaacscript": "6.0.14",
     "isaacscript-lint": "8.1.0",
     "tsx": "4.23.16",
-    "typescript": "7.1.2",
+    "typescript": "6.0.2",
     "typescript-to-lua": "1.37.6"
   }
 }
